@@ -1,0 +1,14 @@
+C:\Users\UYGARRGOKK\Desktop\NİNOVA\İTÜ BİDB\yazilim_p1\proje3\bin\Debug\net10.0\BankaAtm.exe
+C:\Users\UYGARRGOKK\Desktop\NİNOVA\İTÜ BİDB\yazilim_p1\proje3\bin\Debug\net10.0\BankaAtm.deps.json
+C:\Users\UYGARRGOKK\Desktop\NİNOVA\İTÜ BİDB\yazilim_p1\proje3\bin\Debug\net10.0\BankaAtm.runtimeconfig.json
+C:\Users\UYGARRGOKK\Desktop\NİNOVA\İTÜ BİDB\yazilim_p1\proje3\bin\Debug\net10.0\BankaAtm.dll
+C:\Users\UYGARRGOKK\Desktop\NİNOVA\İTÜ BİDB\yazilim_p1\proje3\bin\Debug\net10.0\BankaAtm.pdb
+C:\Users\UYGARRGOKK\Desktop\NİNOVA\İTÜ BİDB\yazilim_p1\proje3\obj\Debug\net10.0\BankaAtm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UYGARRGOKK\Desktop\NİNOVA\İTÜ BİDB\yazilim_p1\proje3\obj\Debug\net10.0\BankaAtm.AssemblyInfoInputs.cache
+C:\Users\UYGARRGOKK\Desktop\NİNOVA\İTÜ BİDB\yazilim_p1\proje3\obj\Debug\net10.0\BankaAtm.AssemblyInfo.cs
+C:\Users\UYGARRGOKK\Desktop\NİNOVA\İTÜ BİDB\yazilim_p1\proje3\obj\Debug\net10.0\BankaAtm.csproj.CoreCompileInputs.cache
+C:\Users\UYGARRGOKK\Desktop\NİNOVA\İTÜ BİDB\yazilim_p1\proje3\obj\Debug\net10.0\BankaAtm.dll
+C:\Users\UYGARRGOKK\Desktop\NİNOVA\İTÜ BİDB\yazilim_p1\proje3\obj\Debug\net10.0\refint\BankaAtm.dll
+C:\Users\UYGARRGOKK\Desktop\NİNOVA\İTÜ BİDB\yazilim_p1\proje3\obj\Debug\net10.0\BankaAtm.pdb
+C:\Users\UYGARRGOKK\Desktop\NİNOVA\İTÜ BİDB\yazilim_p1\proje3\obj\Debug\net10.0\BankaAtm.genruntimeconfig.cache
+C:\Users\UYGARRGOKK\Desktop\NİNOVA\İTÜ BİDB\yazilim_p1\proje3\obj\Debug\net10.0\ref\BankaAtm.dll
